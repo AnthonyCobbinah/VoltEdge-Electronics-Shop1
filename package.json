@@ -1,0 +1,21 @@
+{
+  "name": "voltedge-electronics",
+  "version": "2.0.0",
+  "description": "VoltEdge Electronics - Hardware Store with Admin Deletion and Status System",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "fs-extra": "^11.1.1"
+  },
+  "author": "VoltEdge Team",
+  "license": "ISC"
+}
